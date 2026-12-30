@@ -7,7 +7,7 @@ public class menu : MonoBehaviour
 
     public void Start()
     {
-        music.stopplay 
+        //music.stopplay
     }
     public void PlayButtonClick()
     {
